@@ -1,3 +1,4 @@
+
 name: Build Macaca CSV Uploader
 
 on:
@@ -20,9 +21,9 @@ jobs:
 
       - run: dotnet restore src/MacacaCsvUploader.csproj
 
-      - run: dotnet build src/MacacaCsvUploader.csproj -c Release --no-restore
+      - run: dotnet publish src/MacacaCsvUploader.csproj -c Release --no-restore -o publish
 
       - uses: actions/upload-artifact@v4
         with:
           name: MacacaCsvUploader
-          path: src/bin/Release/net10.0/MacacaCsvUploader.dll
+          path: publish/
