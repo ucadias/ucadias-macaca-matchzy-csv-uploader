@@ -1,0 +1,7 @@
+{
+  "StatsDirectory": "CHANGE_TO_THE_FULL_PATH_OF_csgo/MatchZy_Stats",
+  "WorkerUrl": "https://temporada-macaca-ingest.macacasports.workers.dev/matchzy/csv",
+  "Token": "PUT_INGEST_SECRET_HERE",
+  "PollSeconds": 8,
+  "StableChecks": 3
+}
